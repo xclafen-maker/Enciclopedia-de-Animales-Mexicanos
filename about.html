@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nosotros | Enciclopedia de Animales Mexicanos</title>
+    <meta name="description" content="Conoce el equipo y la misión de la Enciclopedia de Animales Mexicanos.">
+
+    <!-- Estilos base -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/jquery.mCustomScrollbar.min.css">
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+
+    <!-- Favicons / navegador -->
+    <link rel="icon" type="image/png" href="images/Logo EAM.png"><!-- CAMBIA si tu archivo es logo-eam.png -->
+    <link rel="apple-touch-icon" href="images/Logo EAM.png"><!-- idem -->
+
+    <style>
+      :root{--line:#e5e7eb;--accent:#16a34a;--ink:#0f172a;--muted:#6b7280}
+      body{color:var(--ink)}
+      .site-header{position:sticky;top:0;z-index:50;background:linear-gradient(180deg,#fff,#f9fbff);border-bottom:1px solid var(--line)}
+      .mast{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+      .brand{display:flex;align-items:center;gap:.75rem}
+      .brand img{width:44px;height:44px;object-fit:contain;border-radius:12px}
+      .brand .title{font-weight:700}
+      .brand .sub{color:var(--muted);font-size:.9rem}
+      .nav{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+      .nav a{padding:.5rem .75rem;border-radius:10px;color:#0f172a;text-decoration:none}
+      .nav a[aria-current="page"], .nav a:hover{background:#ecfdf5;color:var(--accent)}
+
+      .about-card{background:#fff;border-radius:12px;box-shadow:0 6px 16px rgba(0,0,0,.06);padding:18px;height:100%}
+      .about-card h3{font-size:1.15rem;margin:.4rem 0}
+      .titlepage h2{margin-bottom:.5rem}
+      .titlepage p{color:#555;margin-bottom:1.25rem}
+    </style>
+  </head>
+  <body class="main-layout in_page">
+    <!-- loader (no bloquea si falta la imagen) -->
+    <div class="loader_bg"><div class="loader"><img src="images/loading.gif" alt="Cargando" onerror="this.parentNode.parentNode.style.display='none'"></div></div>
+
+    <!-- Header unificado -->
+    <header id="siteHeader" class="site-header" role="banner">
+      <div class="container">
+        <div class="mast">
+          <div class="brand">
+            <a href="index.html" aria-label="Ir al inicio">
+              <img src="images/Logo EAM.png" alt="Enciclopedia de Animales Mexicanos — logotipo" loading="eager" decoding="async" fetchpriority="high"><!-- CAMBIA si tu archivo es logo-eam.png -->
+            </a>
+            <div>
+              <div class="title">Enciclopedia de Animales Mexicanos</div>
+              <div class="sub">Nosotros</div>
+            </div>
+          </div>
+          <nav class="nav" aria-label="Navegación principal">
+            <a href="index.html">Inicio</a>
+            <a href="about.html" aria-current="page" class="active">Nosotros</a>
+            <a href="service.html">Especies</a>
+            <a href="gallery.html">Galería</a>
+            <a href="testimonial.html">Descargas</a>
+            <a href="contact.html">Contacto</a>
+            <a href="humanidad-animalidad.html">Animalidad y Humanidad</a>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <!-- Nosotros -->
+    <section class="service">
+      <div class="container">
+        <div class="row"><div class="col-md-12">
+          <div class="titlepage">
+            <h2>¿Quiénes <span class="green">somos?</span></h2>
+            <p>Somos un equipo interdisciplinario dedicado a documentar, investigar y difundir la fauna de México con estándares verificables.</p>
+          </div>
+        </div></div>
+
+        <div class="row">
+          <div class="col-md-10 offset-md-1">
+            <div class="row">
+              <div class="col-md-4 col-sm-6">
+                <div class="about-card">
+                  <h3>Misión</h3>
+                  <p>Hacer accesible el conocimiento zoológico y cultural de las especies mexicanas, promoviendo la conservación.</p>
+                </div>
+              </div>
+              <div class="col-md-4 offset-md-1 col-sm-6">
+                <div class="about-card">
+                  <h3>Metodología</h3>
+                  <p>Revisión bibliográfica, consulta de bases oficiales (CONABIO, UICN), validación y referencias trazables.</p>
+                </div>
+              </div>
+              <div class="col-md-4 offset-md-3 col-sm-6 mar_top">
+                <div class="about-card">
+                  <h3>Colaboraciones</h3>
+                  <p>Trabajo con instituciones, comunidades y especialistas para proyectos de impacto regional y nacional.</p>
+                </div>
+              </div>
+              <div class="col-md-4 offset-md-1 col-sm-6 mar_top">
+                <div class="about-card">
+                  <h3>Transparencia</h3>
+                  <p>Publicamos fuentes y actualizaciones periódicas; fomentamos datos abiertos cuando es posible.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+<!-- ===== Dirección Editorial y Coordinaciones ===== -->
+<section class="service" id="equipo">
+  <div class="container">
+    <div class="row"><div class="col-md-12">
+      <div class="titlepage">
+        <h2>Dirección <span class="green">Editorial</span> y Coordinaciones</h2>
+        <p>Equipo responsable de la línea editorial, historia, y la gestión de información y sistemas de comunicación.</p>
+      </div>
+    </div></div>
+
+    <div class="row">
+      <!-- Dirección Editorial -->
+      <div class="col-md-6 col-lg-4">
+        <article class="about-card h-100">
+          <h3 class="mb-2">Dirección Editorial</h3>
+          <ul class="mb-0">
+            <li><strong>Arturo Venebra</strong> <span class="text-muted">(CA)</span></li>
+            <li><strong>Marcela Venebra</strong> <span class="text-muted">(CA · Fenomenología, Teorías de la subjetividad)</span></li>
+          </ul>
+        </article>
+      </div>
+
+      <!-- Coordinación de Historia -->
+      <div class="col-md-6 col-lg-4">
+        <article class="about-card h-100">
+          <h3 class="mb-2">Coordinación de Historia</h3>
+          <ul class="mb-0">
+            <li><strong>Carlos Ledezma</strong> <span class="text-muted">(CA)</span></li>
+          </ul>
+        </article>
+      </div>
+
+      <!-- Gestión de información y sistemas de comunicación -->
+      <div class="col-md-12 col-lg-4 mt-3 mt-lg-0">
+        <article class="about-card h-100">
+          <h3 class="mb-2">Gestión de información y sistemas de comunicación</h3>
+          <ul class="mb-0">
+            <li><strong>Federico Malaquías</strong> <span class="text-muted">(CA · Fenomenología, Teorías de la subjetividad)</span></li>
+          </ul>
+        </article>
+      </div>
+    </div>
+
+    <!-- Adscripciones / Facultades -->
+    <div class="row mt-4">
+      <div class="col-md-12">
+        <article class="about-card">
+          <h3 class="mb-2">Adscripciones</h3>
+          <ul class="mb-0">
+            <li><strong>Facultad de Ciencias</strong></li>
+            <li><strong>Facultad de Humanidades</strong></li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ===== Lineamientos Editoriales ===== -->
+<section class="service" id="lineamientos">
+  <div class="container">
+    <div class="row"><div class="col-md-12">
+      <div class="titlepage">
+        <h2>Lineamientos <span class="green">Editoriales</span></h2>
+        <p>Consulta el documento oficial de criterios, normas y procesos editoriales de la Enciclopedia de Animales Mexicanos.</p>
+      </div>
+    </div></div>
+
+    <div class="row">
+      <div class="col-md-10 offset-md-1">
+        <article class="about-card">
+          <h3 class="mb-2">Documento PDF</h3>
+          <div class="preview mb-3" style="border:1px solid var(--line); border-radius:12px; overflow:hidden">
+            <!-- Vista previa del PDF -->
+            <embed src="LINEAMIENTOS_EDITORIALES_PARA_LA_RECEPCIÓN_DE_ARTÍCULOSEAM.pdf" type="application/pdf" width="100%" height="400px" style="border:0"/>
+          </div>
+          <div class="actions d-flex gap-2 flex-wrap">
+            <a class="btn-linklike" href="LINEAMIENTOS_EDITORIALES_PARA_LA_RECEPCIÓN_DE_ARTÍCULOSEAM.pdf" target="_blank" rel="noopener">Abrir en pestaña</a>
+            <a class="btn-linklike" href="LINEAMIENTOS_EDITORIALES_PARA_LA_RECEPCIÓN_DE_ARTÍCULOSEAM.pdf" download="Lineamientos-Editoriales.pdf">Descargar</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- Footer correcto -->
+    <footer>
+      <div class="footer">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-3 col-sm-6">
+              <ul class="social_icon">
+                <li><a href="#"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
+                <li><a href="#"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+                <li><a href="#"><i class="fa fa-youtube" aria-hidden="true"></i></a></li>
+                <li><a href="#"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
+              </ul>
+              <p class="variat pad_roght2">
+                Proyecto de difusión del conocimiento zoológico y cultural, comprometido con la preservación de la biodiversidad mexicana.
+              </p>
+            </div>
+            <div class="col-md-3 col-sm-6">
+              <h3>Contáctanos</h3>
+              <p class="variat pad_roght2">¿Dudas o colaboraciones?<br> Escríbenos: contacto@eam.org</p>
+            </div>
+            <div class="col-md-3 col-sm-6">
+              <h3>Enlaces útiles</h3>
+              <ul class="link_menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="about.html">¿Quiénes somos?</a></li>
+                <li><a href="animales.html">Especies</a></li>
+                <li><a href="lineas-investigacion.html">Líneas de investigación</a></li>
+                <li><a href="colaboradores.html">Colaboradores</a></li>
+                <li><a href="contact.html">Contacto</a></li>
+              </ul>
+            </div>
+            <div class="col-md-3 col-sm-6">
+              <h3>Nuestra visión</h3>
+              <p class="variat">Documentar y preservar el conocimiento científico y tradicional sobre la fauna de México, de forma abierta y verificable.</p>
+            </div>
+            <div class="col-md-6 offset-md-6">
+              <form id="newsletter" class="bottom_form">
+                <input class="enter" placeholder="Tu correo electrónico" type="email" name="email" required>
+                <button class="sub_btn">Suscribirme</button>
+              </form>
+            </div>
+          </div>
+        </div>
+        <div class="copyright">
+          <div class="container">
+            <div class="row">
+              <div class="col-md-10 offset-md-1">
+                <p>© 2025 Enciclopedia de los Animales Mexicanos. Todos los derechos reservados.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JS con CDN fallback -> evita “no carga” si faltan archivos locales -->
+    <script src="js/jquery.min.js"></script>
+    <script>window.jQuery||document.write('<script src="https://code.jquery.com/jquery-3.6.0.min.js"><\\/script>')</script>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script>if(typeof $.fn.modal==='undefined'){document.write('<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"><\\/script>')}</script>
+
+    <script src="js/jquery.mCustomScrollbar.concat.min.js"></script>
+    <script>
+      // Evita que un error en custom.js rompa la página
+      try { document.write('<script src="js/custom.js"><\\/script>'); } catch(e) {}
+    </script>
+
+    <script>
+      // Header "stuck" protegido
+      (function(){
+        var h = document.getElementById('siteHeader');
+        function onScroll(){ if(!h) return; (window.scrollY>8)?h.classList.add('stuck'):h.classList.remove('stuck'); }
+        onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
+        console.log('about.html listo');
+      })();
+    </script>
+  </body>
+</html>
+
+
